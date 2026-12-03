@@ -1,0 +1,13 @@
+# JMeter generated files
+results/
+dashboard/
+**/dashboard/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE
+.idea/
+.vscode/
