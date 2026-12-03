@@ -109,6 +109,20 @@ The recorded execution summary contains these results:
 
 Avoid high-volume or prolonged tests against public services unless explicitly authorized. Run high-load testing only against systems you own or have permission to test.
 
+## Performance Charts
+
+The following charts visualize the recorded JMeter results summarized above:
+
+### Average Response Time
+
+![Average response time by test](reports/charts/average-response-time.svg)
+
+### Error Rate
+
+![Error rate by test](reports/charts/error-rate.svg)
+
+These charts are based on the recorded summary values in this repository. They are not screenshots from the JMeter HTML Dashboard.
+
 ## Report & Documentation
 
 - [Performance Test Report (PDF)](reports/ecommerce_performance_test_report.pdf)
