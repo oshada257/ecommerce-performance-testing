@@ -109,6 +109,30 @@ The recorded execution summary contains these results:
 
 Avoid high-volume or prolonged tests against public services unless explicitly authorized. Run high-load testing only against systems you own or have permission to test.
 
+## JMeter Dashboard Screenshots
+
+The following screenshots are captured from the Apache JMeter HTML Dashboard generated from the recorded load-test results.
+
+### Dashboard Overview
+
+![JMeter dashboard overview](screenshots/dashboard-overview.png)
+
+### Statistics
+
+![JMeter statistics table](screenshots/Statistics.png)
+
+### Response Times Over Time
+
+![JMeter response times over time](screenshots/Response%20Times%20Over%20Time.png)
+
+### Response Time Percentiles
+
+![JMeter response time percentiles](screenshots/Response%20Time%20Percentiles.png)
+
+### Active Threads Over Time
+
+![JMeter active threads over time](screenshots/Active%20Threads%20Over%20Time.png)
+
 ## Performance Charts
 
 The following charts visualize the recorded JMeter results summarized above:
